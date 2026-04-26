@@ -1,13 +1,12 @@
 ## 👋 Hello, I'm Omar Mostafa  
 
-💻 Computer Science Student  
+ CS Student at ACU  
 
-📧 Email: 42410505.omar@acu.edu.eg  
+📧: 42410505.omar@acu.edu.eg  
 
 ---
 
-### 🚀 About Me
-- 🎓 CS Student at ACU  
+### 
 - 💡 Interested in Programming & Technology  
 - 📚 Currently learning Software Development  
 
